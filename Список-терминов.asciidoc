@@ -1,9 +1,8 @@
 Here are a couple of examples using the anchor macro:
 
-------------------------------------------------------
 Section 1
 ---------
-Link to <<X1,A glossary term>>.
+Link to <<ACPI,A glossary term>>.
 
 Link to <<X2>>.
 
@@ -13,7 +12,7 @@ Example Glossary
 ----------------
 
 [glossary]
-[[X1]] A glossary term::
+[[ACPI]] ACPI::
      The corresponding definition.
 [[X2,second glossary term]] A second glossary term::
      The corresponding definition.
